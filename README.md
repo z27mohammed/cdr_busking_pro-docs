@@ -1,6 +1,6 @@
 # Busking Pro: FiveM music script with bands and a rhythm game (Qbox, QBCore, ESX)
 
-> **This is the documentation of Busking Pro 1.2.0, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Busking Pro 1.2.1, a paid script. The script itself is not in this repository.**
 
 **[▶ Play two of the songs in your browser](https://z27mohammed.github.io/cedar-demos/busking/)**, nothing to install, no account.
 
@@ -55,10 +55,17 @@ exports.cdr_busking_pro:HasLicence(src)  -- boolean
 Event `cdr_busking_pro:songScored` (src, { song, band, xp, level, tip, mult }).
 Client: `exports.cdr_busking_pro:OpenMenu()`.
 
+## FiveM for GTAV Enhanced
+The server side starts and passes our self-tests on FiveM for GTAV Enhanced (server build 182) with Qbox. The part that runs on the player's PC has not been tried there yet. Qbox needs ox_inventory 2.48.3 or newer there.
+
 ## Support
 Discord: https://discord.gg/N7MJxzhPAS · Made by Cedar Scripts
 
 ## Changelog
+- **1.2.1**
+  - FiveM for GTAV Enhanced gives the id of a player who left to the next one who joins. If somebody left while his profile was loading, that next player could get his level and licence, pay for his licence or end up in his band. The script now checks who it is.
+  - The song list did not load on FiveM for GTAV Enhanced, because one line in `data/songs.lua` was not allowed in its newer Lua version. If you keep your own `data/songs.lua` and move to Enhanced, change `bar = bar:gsub(` to `local bar = bar:gsub(` in it.
+  - If the licence server never answers a request, the script now stops waiting after 15 seconds and asks again. Before, it waited without end and stayed idle.
 - **1.2.0** (needs `cdr_busking` 1.1.0 for all of it; with an older one everything works as before, and the console says so)
   - The six songs have chords, an accompaniment and an ending. Your own songs get them with one line, `chords`, in `data/songs.lua`; songs without it stay as they are.
   - A band starts at one moment, and everybody nearby hears all of its instruments.
