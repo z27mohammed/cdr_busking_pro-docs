@@ -1,6 +1,6 @@
 # Busking Pro: FiveM music script with bands and a rhythm game (Qbox, QBCore, ESX)
 
-> **This is the documentation of Busking Pro 1.2.1, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Busking Pro 1.3.0, a paid script. The script itself is not in this repository.**
 
 **[▶ Play two of the songs in your browser](https://z27mohammed.github.io/cedar-demos/busking/)**, nothing to install, no account.
 
@@ -21,7 +21,7 @@ Pro add-on for the free **cdr_busking**. Drop it in, nothing in cdr_busking need
 - **Reputation**: XP per song, 6 levels, up to +20% tips. Saved per character.
 - **Weekly leaderboard**: `/buskboard` or from the menu.
 - **New instruments**: bass guitar and bongos (registered into cdr_busking).
-- Qbox / QBCore / ESX, ox_lib menus, EN / IT / AR.
+- Qbox / QBCore / ESX, ox_lib menus. Languages: English, Italiano, العربية, Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands (`setr ox:locale "en"`, `it`, `ar`, `de`, `fr`, `es`, `pt-br`, `tr`, `pl`, `nl`). German, French, Spanish, Brazilian Portuguese, Turkish, Polish and Dutch are new. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
 
 ## Install
 1. Requires `cdr_busking` (free, 1.1.0 or newer recommended), `ox_lib`, `oxmysql`. ox_target optional.
@@ -62,6 +62,9 @@ The server side starts and passes our self-tests on FiveM for GTAV Enhanced (ser
 Discord: https://discord.gg/N7MJxzhPAS · Made by Cedar Scripts
 
 ## Changelog
+- **1.3.0**
+  - Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
+  - Without ox_target, the [E] at the licence office stopped working when the server did not answer once. The player now gets a message and can try again.
 - **1.2.1**
   - FiveM for GTAV Enhanced gives the id of a player who left to the next one who joins. If somebody left while his profile was loading, that next player could get his level and licence, pay for his licence or end up in his band. The script now checks who it is.
   - The song list did not load on FiveM for GTAV Enhanced, because one line in `data/songs.lua` was not allowed in its newer Lua version. If you keep your own `data/songs.lua` and move to Enhanced, change `bar = bar:gsub(` to `local bar = bar:gsub(` in it.
