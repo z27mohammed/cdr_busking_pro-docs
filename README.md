@@ -1,6 +1,6 @@
 # Busking Pro: FiveM music script with bands and a rhythm game (Qbox, QBCore, ESX)
 
-> **This is the documentation of Busking Pro 1.3.0, a paid script. The script itself is not in this repository.**
+> **This is the documentation of Busking Pro 1.3.1, a paid script. The script itself is not in this repository.**
 
 **[▶ Play two of the songs in your browser](https://z27mohammed.github.io/cedar-demos/busking/)**, nothing to install, no account.
 
@@ -62,6 +62,8 @@ The server side starts and passes our self-tests on FiveM for GTAV Enhanced (ser
 Discord: https://discord.gg/N7MJxzhPAS · Made by Cedar Scripts
 
 ## Changelog
+- **1.3.1**
+  - The licence check finds our server also after it has moved. Please update before 13 January 2027: older versions cannot confirm a key after that. Nothing else has changed, your key and your `config.lua` stay the same.
 - **1.3.0**
   - Seven new languages: Deutsch, Français, Español, Português (Brasil), Türkçe, Polski, Nederlands. Set them with `setr ox:locale`, for example `"de"` or `"pt-br"`. Better wording? Tell us on [Discord](https://discord.gg/N7MJxzhPAS).
   - Without ox_target, the [E] at the licence office stopped working when the server did not answer once. The player now gets a message and can try again.
@@ -77,7 +79,7 @@ Discord: https://discord.gg/N7MJxzhPAS · Made by Cedar Scripts
 - **1.1.2**: player names with special characters can no longer load pictures or turn into links in menus, dialogs and notifications. The leaderboard numbers its lines with #1, #2, #3.
 
 ## Licence key
-The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_busking_pro` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
+The licence key comes with your purchase. Put `set cdr_license_key "KEY"` in your server.cfg **before** `ensure cdr_busking_pro` (use `set`, not `setr`). One key per server. If you run several of our scripts you can use one key per resource with `set cdr_license_key_<resource> "KEY"`. The script validates the key online when it starts; without a valid key it prints a message and stops. If our licence server cannot be reached, a key that was confirmed on your server in the last 14 days keeps working. The server needs outbound HTTPS. The script reads the current address of our licence server from a small file on GitHub (`raw.githubusercontent.com`, or `z27mohammed.github.io` if that fails), so GitHub sees the IP address of your game server, but never your key. Problems: https://discord.gg/N7MJxzhPAS (terms: LICENSE.txt in the download).
 
 ## Italiano
 Sei brani originali, bande fino a 4 musicisti, licenze, zone con bonus e classifica settimanale. Si aggiunge allo script gratuito cdr_busking. Interfaccia in italiano. **[Provalo nel browser](https://z27mohammed.github.io/cedar-demos/busking/it/)**
