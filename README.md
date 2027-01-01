@@ -10,6 +10,8 @@
 
 **Get it:** [Busking Pro in our shop](https://cedarscripts.gumroad.com/l/cdr-busking-pro), €7.99, one key per server, updates included. Questions before you buy: [Discord](https://discord.gg/N7MJxzhPAS).
 
+**[Watch the film on YouTube](https://youtu.be/WLuoBshfTTQ)**: the real interface on 3D renders.
+
 The free base script you need: [cdr_busking](https://github.com/z27mohammed/cdr_busking) (MIT)
 
 Pro add-on for the free **cdr_busking**. Drop it in, nothing in cdr_busking needs editing.
